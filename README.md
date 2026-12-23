@@ -36,7 +36,7 @@ ls src/targets/
 export ANDROID_NDK_HOME=/path/to/android-ndk
 
 # Build for a specific target
-make TARGET=mustang-CP2A.260705.006
+make TARGET=grizzly-CD1A.261005.003
 
 # Or use convenience targets
 make pixel11         # cubs: every supported build (see main README matrix)
